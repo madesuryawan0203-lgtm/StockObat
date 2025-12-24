@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>AI Prediksi Stok Obat</title>
+<link rel="stylesheet" href="obat.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Sistem AI Prediksi & Pengadaan Stok Obat</h1>
+    <p>Decision Support System Periode 90 Hari</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Input Data Obat</h2>
+        <input type="text" id="nama" placeholder="Nama Obat">
+        <input type="number" id="stok" placeholder="Stok Awal">
+        <input type="number" id="harian" placeholder="Pemakaian / Hari">
+        <button onclick="tambahObat()">Tambah Obat</button>
+    </div>
+
+    <div class="card">
+        <h2>Hasil Analisis AI</h2>
+        <table id="tabel">
+            <tr>
+                <th>Obat</th>
+                <th>Stok</th>
+                <th>Kebutuhan 90 Hari</th>
+                <th>Safety Stock</th>
+                <th>Rekomendasi</th>
+                <th>Risiko</th>
+            </tr>
+        </table>
+        <button onclick="jalankanAI()">Jalankan Analisis AI</button>
+    </div>
+
+    <div class="card">
+        <h2>Grafik Prediksi Kebutuhan</h2>
+        <canvas id="grafik" width="900" height="300"></canvas>
+    </div>
+
+</div>
+
+<div id="tooltip"></div>
+
+<script src="obat.js"></script>
+</body>
+</html>
